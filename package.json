@@ -1,0 +1,12 @@
+{
+  "name": "plain-money",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-only personal finance tracker. No dependencies.",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs",
+    "start": "node build.mjs && node serve.mjs"
+  }
+}
